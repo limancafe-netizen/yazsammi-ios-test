@@ -1,0 +1,14 @@
+appId: com.yazsammi.app
+---
+# 03.12: Aralik ikonu ana ekranda (uygulama acilir, ana ekrana donulur, sayfalar cekilir)
+- launchApp
+- waitForAnimationToEnd: { timeout: 8000 }
+- pressKey: Home
+- waitForAnimationToEnd: { timeout: 3000 }
+- takeScreenshot: ikon_sayfa1
+- swipe: { direction: LEFT, duration: 400 }
+- waitForAnimationToEnd: { timeout: 3000 }
+- takeScreenshot: ikon_sayfa2
+- swipe: { direction: LEFT, duration: 400 }
+- waitForAnimationToEnd: { timeout: 3000 }
+- takeScreenshot: ikon_sayfa3
